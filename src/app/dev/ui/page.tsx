@@ -8,6 +8,8 @@ import { Container } from "@/components/ui/Container";
 import { Tag } from "@/components/ui/Tag";
 import { Section } from "@/components/ui/Section";
 import { Heading } from "@/components/ui/Heading";
+import { Button } from "@/components/ui/Button";
+import { Link } from "@/components/ui/Link";
 export const metadata: Metadata = {
   title: "Dev UI Page",
   robots: { index: false, follow: false },
@@ -68,6 +70,11 @@ export default function UiPage() {
             <Tag tone="warm">Tag warm</Tag>
             <Tag>Tag ice cold</Tag>
             <Badge tone="warm"></Badge>
+            <Button>Primair</Button>
+            <Button variant="secundair">Secundair</Button>
+            <Button variant="ghost" size="sm">
+              Ghost klein
+            </Button>
           </div>
         </Container>
       </Section>
@@ -86,6 +93,8 @@ export default function UiPage() {
             <Textarea label="Je bericht" />
             <Checkbox label="Ik ga akkoord met de voorwaarden" />
           </Card>
+          <Button type="submit">Verstuur</Button>
+          <Link href="/">Naar home</Link>
         </Container>
       </Section>
     </main>

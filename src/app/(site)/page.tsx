@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/Button";
+import { Link } from "@/components/ui/Link";
 import clsx from "clsx";
 
 const pijlers = [
@@ -70,12 +71,6 @@ export default function Home() {
           </div>
         </div>
         <div className="horizon" />
-
-        <Button>Primair</Button>
-        <Button variant="secundair">Secundair</Button>
-        <Button variant="ghost" size="sm">
-          Ghost klein
-        </Button>
       </section>
 
       <div className="flame-line" />
@@ -106,6 +101,7 @@ export default function Home() {
             ))}
           </div>
         </div>
+        <Link href="/dev/ui">Naar dev sectie</Link>
       </section>
     </>
   );
