@@ -101,7 +101,6 @@ export default function Home() {
             ))}
           </div>
         </div>
-        <Link href="/dev/ui">Naar dev sectie</Link>
       </section>
     </>
   );
