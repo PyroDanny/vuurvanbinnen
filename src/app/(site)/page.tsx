@@ -1,3 +1,5 @@
+import { Button } from "@/components/ui/Button";
+import { Link } from "@/components/ui/Link";
 import clsx from "clsx";
 
 const pijlers = [
