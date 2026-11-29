@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/Input";
 import { Textarea } from "@/components/ui/Textarea";
 import { Tag } from "@/components/ui/Tag";
 import type { Metadata } from "next";
+import { Checkbox } from "@/components/ui/Checkbox";
 
 export const metadata: Metadata = {
   title: "Dev UI Page",
@@ -69,6 +70,7 @@ export default function UiPage() {
             />
             <Input label="Je naam" />
             <Textarea label="Je bericht" />
+            <Checkbox label="Ik ga akkoord met de voorwaarden" />
           </Card>
         </div>
       </section>
