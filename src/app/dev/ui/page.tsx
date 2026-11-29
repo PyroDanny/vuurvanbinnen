@@ -2,10 +2,11 @@ import { Badge } from "@/components/ui/Badge";
 import { Card, CardBody } from "@/components/ui/Card";
 import { Input } from "@/components/ui/Input";
 import { Textarea } from "@/components/ui/Textarea";
-import { Tag } from "@/components/ui/Tag";
 import type { Metadata } from "next";
 import { Checkbox } from "@/components/ui/Checkbox";
-
+import { Container } from "@/components/ui/Container";
+import { Tag } from "@/components/ui/Tag";
+import { Section } from "@/components/ui/Section";
 export const metadata: Metadata = {
   title: "Dev UI Page",
   robots: { index: false, follow: false },
@@ -14,8 +15,8 @@ export const metadata: Metadata = {
 export default function UiPage() {
   return (
     <main>
-      <section className="section">
-        <div className="container-page stack">
+      <Section>
+        <Container className="stack" size="narrow">
           <h1 className="h2">Dev UI Page</h1>
           <div className="grid-auto">
             <Card interactive className="bg-transparent">
@@ -47,20 +48,20 @@ export default function UiPage() {
               </CardBody>
             </Card>
           </div>
-        </div>
-      </section>
+        </Container>
+      </Section>
       <section className="section">
-        <div className="container-page stack">
+        <Container className="stack" size="narrow">
           <h2 className="h2">Tags</h2>
           <div className="row">
             <Tag tone="warm">Tag warm</Tag>
             <Tag>Tag ice cold</Tag>
             <Badge tone="warm"></Badge>
           </div>
-        </div>
+        </Container>
       </section>
-      <section className="section">
-        <div className="container-page stack">
+      <Section size="sm">
+        <Container className="stack" size="narrow">
           <h2>Formulier</h2>
           <Card className="max-w-xl">
             <Input
@@ -72,8 +73,8 @@ export default function UiPage() {
             <Textarea label="Je bericht" />
             <Checkbox label="Ik ga akkoord met de voorwaarden" />
           </Card>
-        </div>
-      </section>
+        </Container>
+      </Section>
     </main>
   );
 }
