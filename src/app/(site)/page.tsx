@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/Button";
 import { Link } from "@/components/ui/Link";
+import { Section } from "@/components/ui/Section";
 import clsx from "clsx";
 
 const pijlers = [
@@ -35,7 +36,7 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="hero section frost">
+      <Section className="hero section frost">
         <div
           className="orb"
           style={{ width: 520, height: 520, right: "-120px", top: "-80px" }}
@@ -71,12 +72,12 @@ export default function Home() {
           </div>
         </div>
         <div className="horizon" />
-      </section>
+      </Section>
 
       <div className="flame-line" />
 
       {/* Pijlers */}
-      <section id="pijlers" className="section">
+      <Section id="pijlers" className="section">
         <div className="container-page stack" style={{ gap: 40 }}>
           <div className="stack">
             <p className="eyebrow eyebrow-flame">De vier pijlers</p>
@@ -101,7 +102,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </Section>
     </>
   );
 }
