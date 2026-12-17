@@ -42,5 +42,5 @@ export function Card({
 }
 
 export function CardBody({ className, ...props }: React.ComponentProps<"div">) {
-  return <div className={cn("card-body", className)} {...props}></div>;
+  return <div className={cn("card-body", className)} {...props} />;
 }

@@ -28,6 +28,6 @@ export function Section({
     <section
       className={cn(sectionVariants({ size, tone }), className)}
       {...props}
-    ></section>
+    />
   );
 }

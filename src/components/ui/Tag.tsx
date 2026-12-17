@@ -18,7 +18,5 @@ export function Tag({
   tone,
   ...props
 }: React.ComponentProps<"span"> & VariantProps<typeof tagVariants>) {
-  return (
-    <span className={cn(tagVariants({ tone }), className)} {...props}></span>
-  );
+  return <span className={cn(tagVariants({ tone }), className)} {...props} />;
 }

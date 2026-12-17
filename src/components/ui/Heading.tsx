@@ -27,6 +27,6 @@ export function Heading({
   ...props
 }: HeadingProps) {
   return (
-    <Tag className={cn(headingVariants({ size }), className)} {...props}></Tag>
+    <Tag className={cn(headingVariants({ size }), className)} {...props} />
   );
 }

@@ -18,7 +18,5 @@ export function Badge({
   tone,
   ...props
 }: React.ComponentProps<"span"> & VariantProps<typeof badgeVariants>) {
-  return (
-    <span className={cn(badgeVariants({ tone }), className)} {...props}></span>
-  );
+  return <span className={cn(badgeVariants({ tone }), className)} {...props} />;
 }
