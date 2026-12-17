@@ -1,5 +1,3 @@
-import { Button } from "@/components/ui/Button";
-import { Link } from "@/components/ui/Link";
 import { Section } from "@/components/ui/Section";
 import clsx from "clsx";
 

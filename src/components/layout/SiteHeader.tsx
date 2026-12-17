@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ThemeToggle } from "@/components/layout/ThemeToggle";
 
 export default function SiteHeader() {
   return (
@@ -26,6 +27,7 @@ export default function SiteHeader() {
               Agenda
             </a>
           </nav>
+          <ThemeToggle />
         </div>
       </header>
     </>
