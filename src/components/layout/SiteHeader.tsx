@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
+import { CalmToggle } from "@/components/layout/CalmToggle";
 
 export default function SiteHeader() {
   return (
@@ -28,6 +29,7 @@ export default function SiteHeader() {
             </a>
           </nav>
           <ThemeToggle />
+          <CalmToggle />
         </div>
       </header>
     </>
