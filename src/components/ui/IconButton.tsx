@@ -17,6 +17,7 @@ export function IconButton({
     <button
       type={type}
       aria-label={label}
+      title={label}
       className={`icon-btn ${className}`.trim()}
       {...rest}
     >

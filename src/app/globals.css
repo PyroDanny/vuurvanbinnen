@@ -1759,8 +1759,15 @@
   animation: none !important;
   transition: none !important;
 }
-[data-motion="calm"] .embers {
+[data-motion="calm"] {
+  font-size: 19px;
+  line-height: 1.8;
+}
+[data-motion="calm"] :where(.orb, .horizon, .embers, .flame-line::after) {
   display: none;
+}
+[data-motion="calm"] .heat {
+  box-shadow: none;
 }
 [data-motion="calm"] .photo > img {
   filter: saturate(0.75);
